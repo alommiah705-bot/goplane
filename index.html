@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,
+initial-scale=1.0,
+maximum-scale=1.0,
+user-scalable=no">
+
+<title>GoPlane Official Card</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:
+    linear-gradient(-45deg,
+    #020617,
+    #0f172a,
+    #1e3a8a,
+    #0f766e);
+
+    background-size:400% 400%;
+
+    animation:bgMove 10s ease infinite;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+
+    overflow-x:hidden;
+
+    padding:20px;
+}
+
+/* Animated Background */
+
+@keyframes bgMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+/* Main Card */
+
+.main-card{
+
+    width:100%;
+    max-width:400px;
+
+    border-radius:34px;
+
+    overflow:hidden;
+
+    background:
+    rgba(15,23,42,.86);
+
+    backdrop-filter:blur(20px);
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.55);
+
+    margin-top:10px;
+}
+
+/* Header */
+
+.header{
+
+    padding:26px 22px 28px;
+
+    background:
+    linear-gradient(135deg,
+    rgba(37,99,235,.95),
+    rgba(15,118,110,.95));
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* Animated Glow */
+
+.header::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:250px;
+    height:250px;
+
+    background:
+    rgba(255,255,255,.12);
+
+    border-radius:50%;
+
+    top:-120px;
+    right:-80px;
+
+    filter:blur(20px);
+
+    animation:glowMove 5s ease infinite;
+}
+
+@keyframes glowMove{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(20px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+/* Small Headline */
+
+.small-headline{
+
+    display:inline-block;
+
+    background:
+    rgba(255,255,255,.14);
+
+    border:
+    1px solid rgba(255,255,255,.18);
+
+    color:#fff;
+
+    padding:8px 16px;
+
+    border-radius:999px;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    margin-bottom:18px;
+
+    backdrop-filter:blur(10px);
+}
+
+/* Logo */
+
+.logo{
+
+    width:82px;
+    height:82px;
+
+    border-radius:24px;
+
+    background:
+    linear-gradient(135deg,
+    #ffffff,
+    #dbeafe);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:38px;
+
+    margin-bottom:18px;
+
+    animation:floatLogo 3s ease-in-out infinite;
+
+    box-shadow:
+    0 12px 30px rgba(0,0,0,.25);
+}
+
+@keyframes floatLogo{
+
+    0%,100%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-8px);
+    }
+}
+
+.brand{
+
+    color:#fff;
+
+    font-size:34px;
+
+    font-weight:900;
+
+    line-height:1.2;
+}
+
+.brand span{
+    color:#dbeafe;
+}
+
+.subheadline{
+
+    margin-top:10px;
+
+    color:#e2e8f0;
+
+    font-size:15px;
+
+    line-height:1.7;
+
+    font-weight:600;
+}
+
+/* Content */
+
+.content{
+    padding:28px 20px 30px;
+}
+
+/* Identity */
+
+.identity{
+
+    text-align:center;
+
+    margin-bottom:30px;
+}
+
+.name{
+
+    color:#fff;
+
+    font-size:28px;
+
+    font-weight:800;
+
+    line-height:1.5;
+}
+
+.designation{
+
+    color:#94a3b8;
+
+    font-size:15px;
+
+    margin-top:8px;
+
+    letter-spacing:1px;
+}
+
+/* Section */
+
+.section-title{
+
+    color:#22c55e;
+
+    font-size:13px;
+
+    font-weight:800;
+
+    letter-spacing:2px;
+
+    margin-bottom:16px;
+
+    margin-top:24px;
+
+    text-transform:uppercase;
+}
+
+/* Contact Card */
+
+.contact-card{
+
+    background:
+    linear-gradient(135deg,
+    rgba(37,99,235,.18),
+    rgba(15,23,42,.80));
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    border-radius:24px;
+
+    padding:18px;
+
+    margin-bottom:18px;
+
+    transition:.35s;
+}
+
+.contact-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 18px 30px rgba(37,99,235,.20);
+}
+
+/* Row */
+
+.contact-top{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+}
+
+.icon{
+
+    width:58px;
+    height:58px;
+
+    border-radius:18px;
+
+    background:
+    rgba(255,255,255,.10);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:28px;
+
+    color:#fff;
+}
+
+.contact-text{
+    flex:1;
+}
+
+.label{
+
+    color:#cbd5e1;
+
+    font-size:13px;
+
+    margin-bottom:6px;
+
+    font-weight:700;
+}
+
+.number{
+
+    color:#fff;
+
+    font-size:20px;
+
+    font-weight:800;
+
+    line-height:1.5;
+}
+
+/* Button Area */
+
+.action-buttons{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-top:18px;
+}
+
+/* Button */
+
+.action-btn{
+
+    flex:1;
+
+    text-decoration:none;
+
+    text-align:center;
+
+    padding:14px 12px;
+
+    border-radius:16px;
+
+    font-size:14px;
+
+    font-weight:800;
+
+    transition:.3s;
+}
+
+/* WhatsApp */
+
+.whatsapp-btn{
+
+    background:
+    linear-gradient(135deg,
+    #22c55e,
+    #16a34a);
+
+    color:#fff;
+}
+
+.whatsapp-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 12px 24px rgba(34,197,94,.30);
+}
+
+/* Copy */
+
+.copy-btn{
+
+    background:
+    rgba(255,255,255,.08);
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    color:#fff;
+}
+
+.copy-btn:hover{
+
+    background:
+    rgba(255,255,255,.14);
+
+    transform:translateY(-2px);
+}
+
+/* Address */
+
+.address-box{
+
+    background:
+    rgba(255,255,255,.04);
+
+    border:
+    1px solid rgba(255,255,255,.06);
+
+    border-radius:22px;
+
+    padding:18px;
+
+    margin-bottom:16px;
+
+    display:flex;
+
+    gap:14px;
+}
+
+.address-icon{
+
+    width:56px;
+    height:56px;
+
+    border-radius:18px;
+
+    background:
+    rgba(34,197,94,.14);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#22c55e;
+
+    font-size:26px;
+}
+
+.address-title{
+
+    color:#22c55e;
+
+    font-size:14px;
+
+    font-weight:800;
+
+    margin-bottom:8px;
+}
+
+.address{
+
+    color:#f1f5f9;
+
+    font-size:16px;
+
+    line-height:1.8;
+
+    font-weight:600;
+}
+
+/* Footer */
+
+.footer{
+
+    margin-top:24px;
+
+    text-align:center;
+
+    color:#94a3b8;
+
+    font-size:13px;
+
+    line-height:1.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="main-card">
+
+    <!-- Header -->
+    <div class="header">
+
+        <!-- Small Headline -->
+        <div class="small-headline">
+            OFFICIAL DIGITAL CONTACT CARD
+        </div>
+
+        <!-- Logo -->
+        <div class="logo">
+            ✈️
+        </div>
+
+        <!-- Brand -->
+        <div class="brand">
+            Go<span>Plane</span>
+        </div>
+
+        <!-- Description -->
+        <div class="subheadline">
+
+            Trusted Air Ticketing,
+            Reservation & Travel Support Service
+
+        </div>
+
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+
+        <!-- Name -->
+        <div class="identity">
+
+            <div class="name">
+                Md. Azmal Hossan Nazib
+            </div>
+
+            <div class="designation">
+                Reservation Officer
+            </div>
+
+        </div>
+
+        <!-- Contact -->
+        <div class="section-title">
+            WhatsApp Support
+        </div>
+
+        <!-- Card 1 -->
+        <div class="contact-card">
+
+            <div class="contact-top">
+
+                <div class="icon">
+                    💬
+                </div>
+
+                <div class="contact-text">
+
+                    <div class="label">
+                        Official WhatsApp
+                    </div>
+
+                    <div class="number">
+                        +880 1955-006004
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="action-buttons">
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/8801955006004"
+                target="_blank"
+                class="action-btn whatsapp-btn">
+
+                    Open WhatsApp
+
+                </a>
+
+                <!-- Copy -->
+                <a href="javascript:void(0)"
+                onclick="copyNumber('8801955006004')"
+                class="action-btn copy-btn">
+
+                    Copy Number
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Card 2 -->
+        <div class="contact-card">
+
+            <div class="contact-top">
+
+                <div class="icon">
+                    📞
+                </div>
+
+                <div class="contact-text">
+
+                    <div class="label">
+                        Reservation Assistance
+                    </div>
+
+                    <div class="number">
+                        +880 1736-353543
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+            <div class="action-buttons">
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/8801736353543"
+                target="_blank"
+                class="action-btn whatsapp-btn">
+
+                    Open WhatsApp
+
+                </a>
+
+                <!-- Copy -->
+                <a href="javascript:void(0)"
+                onclick="copyNumber('8801736353543')"
+                class="action-btn copy-btn">
+
+                    Copy Number
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Address -->
+        <div class="section-title">
+            Office Locations
+        </div>
+
+        <!-- Office -->
+        <div class="address-box">
+
+            <div class="address-icon">
+                📍
+            </div>
+
+            <div>
+
+                <div class="address-title">
+                    Corporate Office
+                </div>
+
+                <div class="address">
+
+                    2 New Paltan,
+                    Culvert Road,
+                    Rupayan FPAB Tower,
+                    Suite-Q, 1st Floor,
+                    Dhaka-1000
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Branch -->
+        <div class="address-box">
+
+            <div class="address-icon">
+                🏢
+            </div>
+
+            <div>
+
+                <div class="address-title">
+                    Branch Office
+                </div>
+
+                <div class="address">
+
+                    Rashid Mansion,
+                    House-13, Road-3,
+                    Block-A, Section-11,
+                    Mirpur, Pallabi,
+                    Dhaka-1216
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+
+            © 2026 GoPlane Private Limited<br>
+
+            Official Business Contact Interface
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Copy Script -->
+
+<script>
+
+function copyNumber(number){
+
+    navigator.clipboard.writeText(number);
+
+    alert("Number Copied: " + number);
+}
+
+</script>
+
+</body>
+</html>
